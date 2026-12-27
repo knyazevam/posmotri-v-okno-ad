@@ -1,0 +1,1 @@
+git@github.com:knyazevam/posmotri-v-okno-ad.git

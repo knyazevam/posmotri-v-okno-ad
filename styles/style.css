@@ -49,3 +49,285 @@ ol {
 .custom-scrollbar::-webkit-scrollbar-thumb {
   background-color: #D9D9D9;
 }
+
+
+
+.page {
+  display: flex;
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+  align-self: center;
+  justify-self: center;
+  align-content: flex-end;
+  gap: 30px;
+  width: 1140px;
+  height: 534px;
+  margin-left: 30px;
+}
+
+.result {
+  display: grid ;
+  grid-template-rows: 386px 54px;
+  max-width: 711px;
+  gap: 16px ;
+  align-self: flex-end;
+}
+
+.result__video {
+  width: 711px;
+  height: 386px;
+  object-fit:fill
+}
+
+
+.content__details {  /*весь блок справа*/
+  display: flex; 
+  flex-direction: column;
+  gap: 26px;
+  width: 399px;
+  height: 534px;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.content__list-container { /*весь контейнерт с городами*/
+  overflow-y: scroll;
+  height: 534px ;
+  display: flex;
+  flex-direction: column;
+  gap: 30px ;
+}
+
+.content__video-card-thumbnail {  /*размер видео спарва*/
+  height: 103px ;
+  width: 194px;
+}
+
+.content__list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.content__video-card-description-container {  /*Управляет Белгород/ночнойбелгород*/
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 103px;
+  width: 196px;
+  text-align: left;
+  flex-grow: 1;
+}
+
+.content__video-card { /*Управляет всем блоком Белгород/ночной белгород/видео*/
+  display: flex;
+  flex-direction: row;
+  height: 103px;
+  width: 390px;
+  align-content: flex-start;
+}
+
+h1.title {
+  font-weight: 700;
+  font-size: 75px;
+  line-height: 94%;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  font-family: Oswald;
+}
+
+.content__accent {
+  color: #545050;
+}
+
+.content__video-card-title {
+  font-family: Oswald;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: white;
+    overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.content__card-link {
+  text-decoration: none;
+  display: block;
+  cursor: pointer;
+}
+
+.content__card-link_current:active {
+  background-color: #545050;
+}
+
+.content__card-link_current:hover {
+  text-decoration: underline white 1px solid;
+}
+
+.content__card-link_current:focus {
+  outline: 1px white solid;
+}
+
+.content__list-item {
+  padding: 3px;
+}
+
+.content__video-card-description {
+  font-family: "Fira Sans Condensed";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 16.2px;
+  letter-spacing: 0%;
+  color: #fff;
+    overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-form__fieldset-title {
+font-family: "Fira Sans Condensed";
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #fff;
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.search-form__checkbox-list {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.search-form__fieldset {
+  border: none;
+  width: 212px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.search-form__label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
+  gap: 5px;
+}
+
+.search-form__textfield {
+  border: none;
+    cursor: pointer;
+  border-top: solid white 1px ;
+  border-bottom: solid white 1px ;
+  color: #fff;
+  background-color: transparent;
+  appearance: none;
+  height: 27px;
+  margin-top: 4px;
+  width: 225px;
+}
+
+.search-form__textfield::placeholder {
+  color:rgb(255 255 255 / 0.7) ;
+  font-family: "Fira Sans Condensed";
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.search-form__textfield:has(:focus-visible) {
+  outline: 1px solid #fff;
+}
+
+.search-form__pseudo-checkbox {
+  border: #fff 1px solid;
+  width: 19px;
+  height: 19px;
+  padding: 1px;
+    cursor: pointer;
+}
+
+.search-form__pseudo-checkbox::after {
+  content: "";
+  display: block;
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+.search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
+  opacity: 1;
+}
+
+.search-form__label:hover {
+  text-decoration: underline solid white;
+}
+
+.button {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  font-family: "Fira Sans Condensed";
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  cursor: pointer;
+}
+
+.search-form__submit-button {
+  align-self: center;
+  justify-items: center;
+  width: 194px;
+  height: 34px;
+  align-self: flex-end;
+}
+
+.more-button {
+  width: 390px;
+  height: 34px;
+   padding: 10px; 
+  justify-items: center;
+  align-content: center;
+  margin-top: -20px;
+
+}
+
+.button:active {
+  background-color: #545050;
+}
+
+.button:hover {
+  text-decoration: underline white 1px solid;
+}
+
+.button:focus-visible {
+  outline: 1px white solid;
+}
+
+.result__video-container {
+  position: relative;
+}
+.content__list-container {
+  position: relative;
+}
